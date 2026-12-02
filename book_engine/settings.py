@@ -52,13 +52,8 @@ WSGI_APPLICATION = 'book_engine.wsgi.application'
 # =========================================================
 DATABASES = {
     'default': {
-        'ENGINE': 'djongo',
-        'NAME': 'book_recommender_db',  # This is the DB name to look for in Compass
-        'ENFORCE_SCHEMA': False,        # CRITICAL for MongoDB flexibility
-        'CLIENT': {
-            'host': '127.0.0.1',
-            'port': 27017,
-        }
+        'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': 'db.sqlite3',
     }
 }
 
